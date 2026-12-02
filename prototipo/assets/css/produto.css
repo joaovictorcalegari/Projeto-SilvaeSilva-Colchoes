@@ -7,10 +7,10 @@
   background: linear-gradient(180deg, var(--fundo-2), #fff);
 }
 
-.galeria__principal.tema-1 { background: radial-gradient(circle at 76% 16%, rgba(204, 61, 255, 0.16), transparent 55%), linear-gradient(155deg, #fdfbff 10%, #f2e9fb 100%); }
-.galeria__principal.tema-2 { background: radial-gradient(circle at 26% 22%, rgba(204, 61, 255, 0.20), transparent 58%), linear-gradient(155deg, #fff8fe 10%, #f6e3fb 100%); }
-.galeria__principal.tema-3 { background: radial-gradient(circle at 70% 78%, rgba(204, 61, 255, 0.14), transparent 55%), linear-gradient(155deg, #f8f6fa 10%, #eee7f5 100%); }
-.galeria__principal.tema-4 { background: radial-gradient(circle at 50% 10%, rgba(204, 61, 255, 0.22), transparent 60%), linear-gradient(155deg, #fdf9ff 10%, #f0e2fa 100%); }
+.galeria__principal.tema-1 { background: radial-gradient(circle at 76% 16%, rgba(254, 226, 70, 0.16), transparent 55%), linear-gradient(155deg, #fffdf6 10%, #fdf8cf 100%); }
+.galeria__principal.tema-2 { background: radial-gradient(circle at 26% 22%, rgba(254, 226, 70, 0.20), transparent 58%), linear-gradient(155deg, #fffdf5 10%, #fdf9d6 100%); }
+.galeria__principal.tema-3 { background: radial-gradient(circle at 70% 78%, rgba(254, 226, 70, 0.14), transparent 55%), linear-gradient(155deg, #fdfcf4 10%, #f5f1dc 100%); }
+.galeria__principal.tema-4 { background: radial-gradient(circle at 50% 10%, rgba(254, 226, 70, 0.22), transparent 60%), linear-gradient(155deg, #fffdf6 10%, #faf3c3 100%); }
 
 .produto-detalhe {
   display: grid;
@@ -31,8 +31,8 @@
   border: 1px solid var(--linha);
   border-radius: 26px;
   background:
-    radial-gradient(circle at 76% 16%, rgba(204, 61, 255, 0.16), transparent 55%),
-    linear-gradient(155deg, #fdfbff 10%, #f2e9fb 100%);
+    radial-gradient(circle at 76% 16%, rgba(254, 226, 70, 0.16), transparent 55%),
+    linear-gradient(155deg, #fffdf6 10%, #fdf8cf 100%);
   overflow: hidden;
   transition: background 0.4s ease;
 }
@@ -97,12 +97,12 @@
   padding: 8px;
   border: 1.5px solid var(--linha);
   border-radius: 14px;
-  background: linear-gradient(150deg, #fdfbff, #f4ecfb);
+  background: linear-gradient(150deg, #fffdf6, #fdfaed);
   overflow: hidden;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 .galeria__mini .arte { width: 100%; height: 100%; }
-.galeria__mini:hover { transform: translateY(-2px); border-color: #cbbfe0; }
+.galeria__mini:hover { transform: translateY(-2px); border-color: #c7c9b2; }
 .galeria__mini.is-ativo { border-color: var(--roxo); box-shadow: 0 0 0 2px var(--roxo-claro); }
 
 /* -------------------------------- Info ----------------------------------- */
@@ -117,20 +117,6 @@
   color: var(--roxo-escuro);
 }
 .info__titulo { margin-top: 10px; font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.04em; }
-
-.info__avaliacao {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 12px;
-  font-size: 12.5px;
-  color: var(--texto);
-}
-.info__avaliacao .estrelas { font-size: 13px; }
-.info__avaliacao .linha { width: 1px; height: 12px; background: var(--linha); }
-.info__avaliacao a { color: var(--roxo-escuro); font-weight: 600; }
-.info__avaliacao a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .info__preco {
   margin-top: 22px;
@@ -237,7 +223,7 @@
 .tamanho-opcao:hover:not(:disabled) { border-color: var(--tinta); }
 .tamanho-opcao.is-ativo { background: var(--tinta); border-color: var(--tinta); color: #fff; }
 .tamanho-opcao:disabled {
-  color: #b6afc2;
+  color: #b9c2d4;
   background: var(--fundo-2);
   border-style: dashed;
   cursor: not-allowed;

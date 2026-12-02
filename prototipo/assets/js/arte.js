@@ -68,6 +68,9 @@ window.ARTE_SILVA = `
   <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/>
   </symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>
+  </symbol>
   <symbol id="i-local" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
     <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/>
   </symbol>
@@ -102,66 +105,66 @@ window.ARTE_SILVA = `
 
   <!-- ========================== ILUSTRAÇÕES ============================ -->
   <symbol id="art-colchao" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="252" rx="146" ry="13" fill="#e9e2f2"/>
+    <ellipse cx="200" cy="252" rx="146" ry="13" fill="#e8e9df"/>
     <g transform="rotate(-9 128 106)">
-      <rect x="84" y="84" width="96" height="56" rx="20" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-      <path d="M99 111h66" stroke="#f1e8fa" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+      <rect x="84" y="84" width="96" height="56" rx="20" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+      <path d="M99 111h66" stroke="#eff0df" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
     </g>
     <g transform="rotate(7 276 106)">
-      <rect x="220" y="88" width="96" height="56" rx="20" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-      <path d="M235 115h66" stroke="#f1e8fa" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+      <rect x="220" y="88" width="96" height="56" rx="20" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+      <path d="M235 115h66" stroke="#eff0df" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
     </g>
-    <rect x="66" y="128" width="268" height="44" rx="22" fill="#f3e9fc"/>
-    <rect x="66" y="152" width="268" height="82" rx="16" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <path d="M88 164h224" stroke="#efe6fa" stroke-width="3" stroke-dasharray="1 12" stroke-linecap="round"/>
-    <path d="M88 186h224" stroke="#f6f0fc" stroke-width="3" stroke-linecap="round"/>
-    <rect x="84" y="200" width="232" height="14" rx="7" fill="#cc3dff" opacity=".9"/>
-    <circle cx="330" cy="66" r="27" fill="#cc3dff" opacity=".12"/>
-    <circle cx="330" cy="66" r="10" fill="#cc3dff" opacity=".4"/>
+    <rect x="66" y="128" width="268" height="44" rx="22" fill="#fdf8d0"/>
+    <rect x="66" y="152" width="268" height="82" rx="16" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <path d="M88 164h224" stroke="#e9eadf" stroke-width="3" stroke-dasharray="1 12" stroke-linecap="round"/>
+    <path d="M88 186h224" stroke="#f4f4ed" stroke-width="3" stroke-linecap="round"/>
+    <rect x="84" y="200" width="232" height="14" rx="7" fill="#fee246" opacity=".9"/>
+    <circle cx="330" cy="66" r="27" fill="#fee246" opacity=".12"/>
+    <circle cx="330" cy="66" r="10" fill="#fee246" opacity=".4"/>
   </symbol>
 
   <symbol id="art-cama" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="254" rx="150" ry="13" fill="#e9e2f2"/>
+    <ellipse cx="200" cy="254" rx="150" ry="13" fill="#e8e9df"/>
     <rect x="56" y="72" width="120" height="154" rx="18" fill="#16121c"/>
-    <rect x="72" y="88" width="88" height="122" rx="12" fill="#2b2436"/>
-    <path d="M86 112h60M86 134h60" stroke="#cc3dff" stroke-width="3" opacity=".85" stroke-linecap="round"/>
-    <rect x="112" y="132" width="96" height="44" rx="16" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <rect x="196" y="140" width="72" height="36" rx="13" fill="#faf7fe" stroke="#efe6fa" stroke-width="2"/>
-    <rect x="84" y="160" width="292" height="34" rx="16" fill="#f3e9fc"/>
-    <rect x="84" y="176" width="292" height="58" rx="12" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <rect x="84" y="206" width="292" height="28" rx="8" fill="#cc3dff" opacity=".85"/>
+    <rect x="72" y="88" width="88" height="122" rx="12" fill="#0a1d46"/>
+    <path d="M86 112h60M86 134h60" stroke="#fee246" stroke-width="3" opacity=".85" stroke-linecap="round"/>
+    <rect x="112" y="132" width="96" height="44" rx="16" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <rect x="196" y="140" width="72" height="36" rx="13" fill="#fdfbf3" stroke="#e9eadf" stroke-width="2"/>
+    <rect x="84" y="160" width="292" height="34" rx="16" fill="#fdf8d0"/>
+    <rect x="84" y="176" width="292" height="58" rx="12" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <rect x="84" y="206" width="292" height="28" rx="8" fill="#fee246" opacity=".85"/>
     <path d="M96 210h268" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
     <rect x="104" y="234" width="12" height="26" rx="4" fill="#16121c"/>
     <rect x="344" y="234" width="12" height="26" rx="4" fill="#16121c"/>
   </symbol>
 
   <symbol id="art-sofa" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="252" rx="152" ry="14" fill="#e9e2f2"/>
-    <rect x="64" y="112" width="272" height="64" rx="18" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
-    <rect x="50" y="138" width="44" height="90" rx="20" fill="#cc3dff"/>
-    <rect x="306" y="138" width="44" height="90" rx="20" fill="#cc3dff"/>
-    <rect x="82" y="102" width="112" height="66" rx="18" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
-    <rect x="206" y="102" width="112" height="66" rx="18" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
-    <rect x="82" y="176" width="236" height="40" rx="14" fill="#faf7fe"/>
-    <rect x="82" y="166" width="236" height="54" rx="15" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <path d="M100 184h200" stroke="#f0e9f8" stroke-width="3" stroke-dasharray="1 10" stroke-linecap="round"/>
+    <ellipse cx="200" cy="252" rx="152" ry="14" fill="#e8e9df"/>
+    <rect x="64" y="112" width="272" height="64" rx="18" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
+    <rect x="50" y="138" width="44" height="90" rx="20" fill="#fee246"/>
+    <rect x="306" y="138" width="44" height="90" rx="20" fill="#fee246"/>
+    <rect x="82" y="102" width="112" height="66" rx="18" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
+    <rect x="206" y="102" width="112" height="66" rx="18" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
+    <rect x="82" y="176" width="236" height="40" rx="14" fill="#fdfbf3"/>
+    <rect x="82" y="166" width="236" height="54" rx="15" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <path d="M100 184h200" stroke="#fbf8de" stroke-width="3" stroke-dasharray="1 10" stroke-linecap="round"/>
     <rect x="96" y="212" width="12" height="24" rx="4" fill="#16121c"/>
     <rect x="292" y="212" width="12" height="24" rx="4" fill="#16121c"/>
     <g transform="rotate(-10 160 130)">
-      <rect x="136" y="112" width="48" height="38" rx="12" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
+      <rect x="136" y="112" width="48" height="38" rx="12" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
     </g>
   </symbol>
 
   <symbol id="art-guarda-roupa" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="268" rx="128" ry="12" fill="#e9e2f2"/>
-    <rect x="92" y="44" width="216" height="216" rx="12" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <rect x="106" y="58" width="90" height="188" rx="6" fill="#faf7fe" stroke="#efe6fa" stroke-width="2"/>
-    <rect x="204" y="58" width="90" height="188" rx="6" fill="#faf7fe" stroke="#efe6fa" stroke-width="2"/>
-    <rect x="196" y="58" width="4" height="188" fill="#e9e0f3"/>
-    <rect x="106" y="58" width="90" height="13" rx="5" fill="#cc3dff" opacity=".85"/>
-    <rect x="204" y="58" width="90" height="13" rx="5" fill="#cc3dff" opacity=".85"/>
-    <path d="M120 96h64M120 116h64" stroke="#f2ebfa" stroke-width="3" stroke-linecap="round"/>
-    <path d="M216 96h64M216 116h64" stroke="#f2ebfa" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="200" cy="268" rx="128" ry="12" fill="#e8e9df"/>
+    <rect x="92" y="44" width="216" height="216" rx="12" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <rect x="106" y="58" width="90" height="188" rx="6" fill="#fdfbf3" stroke="#e9eadf" stroke-width="2"/>
+    <rect x="204" y="58" width="90" height="188" rx="6" fill="#fdfbf3" stroke="#e9eadf" stroke-width="2"/>
+    <rect x="196" y="58" width="4" height="188" fill="#e6e8da"/>
+    <rect x="106" y="58" width="90" height="13" rx="5" fill="#fee246" opacity=".85"/>
+    <rect x="204" y="58" width="90" height="13" rx="5" fill="#fee246" opacity=".85"/>
+    <path d="M120 96h64M120 116h64" stroke="#f2f3e8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M216 96h64M216 116h64" stroke="#f2f3e8" stroke-width="3" stroke-linecap="round"/>
     <rect x="186" y="142" width="6" height="36" rx="3" fill="#16121c"/>
     <rect x="208" y="142" width="6" height="36" rx="3" fill="#16121c"/>
     <rect x="104" y="258" width="14" height="10" rx="3" fill="#16121c"/>
@@ -169,29 +172,29 @@ window.ARTE_SILVA = `
   </symbol>
 
   <symbol id="art-mesa" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="258" rx="150" ry="12" fill="#e9e2f2"/>
-    <rect x="112" y="108" width="52" height="76" rx="12" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
-    <rect x="236" y="108" width="52" height="76" rx="12" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
+    <ellipse cx="200" cy="258" rx="150" ry="12" fill="#e8e9df"/>
+    <rect x="112" y="108" width="52" height="76" rx="12" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
+    <rect x="236" y="108" width="52" height="76" rx="12" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
     <rect x="88" y="146" width="16" height="94" rx="6" fill="#16121c"/>
     <rect x="296" y="146" width="16" height="94" rx="6" fill="#16121c"/>
-    <rect x="72" y="150" width="256" height="16" rx="8" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <rect x="86" y="164" width="228" height="8" rx="4" fill="#cc3dff" opacity=".85"/>
-    <rect x="172" y="112" width="56" height="40" rx="8" fill="#cc3dff" opacity=".9"/>
+    <rect x="72" y="150" width="256" height="16" rx="8" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <rect x="86" y="164" width="228" height="8" rx="4" fill="#fee246" opacity=".85"/>
+    <rect x="172" y="112" width="56" height="40" rx="8" fill="#fee246" opacity=".9"/>
     <path d="M200 112V86M186 98l14-14 14 14" stroke="#16121c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="200" cy="82" r="7" fill="#16121c"/>
   </symbol>
 
   <symbol id="art-poltrona" viewBox="0 0 400 300">
-    <ellipse cx="200" cy="250" rx="130" ry="13" fill="#e9e2f2"/>
-    <rect x="96" y="108" width="208" height="76" rx="20" fill="#f3e9fc" stroke="#ece3f7" stroke-width="2"/>
-    <rect x="72" y="138" width="44" height="94" rx="20" fill="#cc3dff"/>
-    <rect x="284" y="138" width="44" height="94" rx="20" fill="#cc3dff"/>
-    <rect x="98" y="164" width="204" height="58" rx="16" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
-    <rect x="118" y="178" width="164" height="30" rx="12" fill="#faf7fe"/>
+    <ellipse cx="200" cy="250" rx="130" ry="13" fill="#e8e9df"/>
+    <rect x="96" y="108" width="208" height="76" rx="20" fill="#fdf8d0" stroke="#e7e8dc" stroke-width="2"/>
+    <rect x="72" y="138" width="44" height="94" rx="20" fill="#fee246"/>
+    <rect x="284" y="138" width="44" height="94" rx="20" fill="#fee246"/>
+    <rect x="98" y="164" width="204" height="58" rx="16" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
+    <rect x="118" y="178" width="164" height="30" rx="12" fill="#fdfbf3"/>
     <rect x="124" y="222" width="12" height="24" rx="4" fill="#16121c"/>
     <rect x="264" y="222" width="12" height="24" rx="4" fill="#16121c"/>
     <g transform="rotate(-8 200 136)">
-      <rect x="170" y="116" width="60" height="42" rx="13" fill="#ffffff" stroke="#e6ddf1" stroke-width="2"/>
+      <rect x="170" y="116" width="60" height="42" rx="13" fill="#ffffff" stroke="#e1e3d5" stroke-width="2"/>
     </g>
   </symbol>
 </svg>`;

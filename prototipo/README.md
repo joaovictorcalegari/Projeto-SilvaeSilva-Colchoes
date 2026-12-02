@@ -26,6 +26,8 @@ e acesse `http://localhost:4173`.
 - **Página de produto**: seleção de cor e tamanho com **preço e estoque por variação**,
   limite de quantidade pelo estoque, galeria (trocando o tom das imagens), acordeões e
   produtos relacionados.
+- **Home** com hero usando a foto da loja, avaliação do Google e seção **Onde estamos**
+  com mapa incorporado, endereço, horário de funcionamento e link de rota.
 - Layout responsivo (desktop, tablet e celular).
 
 ## O que é provisório
@@ -37,7 +39,8 @@ e acesse `http://localhost:4173`.
 | Produtos, preços e estoque | Dados fixos no HTML (serão vindos do banco) |
 | Login do dono / painel administrativo | Ainda não faz parte deste protótipo |
 | Paginação do catálogo | Visual (links sem ação) |
-| Redes sociais, endereço, e-mail | Dados de exemplo |
+| Redes sociais, e-mail e telefone | Dados de exemplo |
+| Endereço e horário | Dados reais da loja (Cidade Pomar, Serra - ES) |
 
 ## Estrutura
 
@@ -50,10 +53,12 @@ prototipo/
     ├── css/
     │   ├── base.css           # Variáveis, header, botões, carrinho, footer
     │   ├── componentes.css    # Cards de produto e títulos de seção
-    │   ├── home.css           # Hero, categorias, banner, sobre
+    │   ├── home.css           # Hero, categorias, banner, sobre, onde estamos
     │   ├── catalogo.css       # Topo, filtros, grade e paginação
     │   ├── produto.css        # Galeria, variações, acordeões
     │   └── responsivo.css     # Media queries
+    ├── img/
+    │   └── hero-loja.jpg      # Foto de fundo do hero
     └── js/
         ├── arte.js            # Sprite de ícones + ilustrações SVG
         └── app.js             # Menu, carrinho, filtros, produto e WhatsApp

@@ -15,12 +15,12 @@
 }
 
 @media (max-width: 1024px) {
-  .hero { padding: 52px 0 88px; }
+  .hero { padding: 80px 0 100px; }
   .hero__titulo { font-size: clamp(38px, 5.4vw, 56px); }
-  .hero__flutuante--frete { left: -12px; }
-  .hero__flutuante--off { right: -8px; }
   .secao { padding: 60px 0; }
   .banner-promo { padding: 42px; }
+  .local { gap: 26px; }
+  .local__mapa { min-height: 420px; }
 }
 
 /* ----------------------------- Até 980px --------------------------------- */
@@ -51,15 +51,24 @@
   .nav__link { padding: 15px 2px; border-bottom: 1px solid var(--linha); font-size: 13px; }
   .nav__link:last-child { border-bottom: 0; }
   .nav__link::after { display: none; }
+  .nav__link.nav__link--local {
+    justify-content: center;
+    margin: 10px 0;
+    padding: 13px 14px;
+    border: 1px solid var(--primaria);
+    border-radius: 12px;
+    background: var(--primaria-suave);
+  }
   .busca { width: 170px; }
 
   /* Hero */
-  .hero__grade { grid-template-columns: 1fr; gap: 48px; }
+  .hero { padding: 68px 0 88px; }
   .hero__texto { max-width: 560px; }
-  .hero__vitrine { width: 100%; max-width: 540px; margin: 0 auto; }
-  .hero__arte { height: 260px; }
-  .hero__flutuante--frete { left: -6px; bottom: 26px; }
-  .hero__flutuante--off { top: 18px; right: -6px; }
+
+  /* Onde estamos */
+  .local { grid-template-columns: 1fr; gap: 30px; }
+  .local__info { order: 1; }
+  .local__mapa { order: 2; min-height: 380px; }
 
   /* Confiança */
   .confianca { margin-top: -38px; }
@@ -80,7 +89,7 @@
 
   /* Catálogo */
   .catalogo { grid-template-columns: 1fr; gap: 24px; padding: 30px 0 64px; }
-  .filtros { position: static; display: none; }
+  .filtros { position: static; display: none; max-height: none; overflow: visible; scroll-margin-top: 84px; }
   .filtros.is-aberto { display: block; animation: abrirFiltros 0.25s ease; }
   .filtros__aplicar { display: inline-flex; }
   .catalogo__filtro-btn { display: inline-flex; }
@@ -109,19 +118,12 @@
   .busca { display: none; }
   .logo__nome { font-size: 22px; }
 
-  .hero { padding: 42px 0 76px; }
+  .hero { padding: 56px 0 76px; }
   .hero__titulo { font-size: clamp(34px, 8.2vw, 46px); }
   .hero__texto { font-size: 14.5px; }
-  .hero__numeros { gap: 28px; margin-top: 36px; }
+  .hero__numeros { gap: 24px 32px; margin-top: 36px; }
   .hero__numero strong { font-size: 22px; }
-  .hero__arte { height: 230px; }
-  .hero__cartao { padding: 18px; border-radius: 22px; }
-  .hero__cartao-rodape { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .hero__preco { text-align: left; }
-  .hero__flutuante--off { padding: 10px 14px; }
-  .hero__flutuante--off strong { font-size: 20px; }
-  .hero__flutuante--frete { padding: 9px 13px; }
-  .hero__flutuante--frete strong { font-size: 12px; }
+  .local__mapa { min-height: 320px; border-radius: 20px; }
 
   .confianca__grade { grid-template-columns: 1fr; }
   .confianca__item, .confianca__item:nth-child(odd) { border-right: 0; border-bottom: 1px solid var(--linha); padding: 10px 6px; }
@@ -175,10 +177,10 @@
   .produto__favorito .icone { width: 14px; height: 14px; }
 
   .secao__titulo { font-size: 26px; }
-  .hero__numeros { gap: 22px; }
+  .hero__numeros { gap: 20px 26px; }
   .hero__numeros .hero__numero span { font-size: 11px; }
-  .hero__etiqueta { font-size: 10px; }
-  .hero__cartao-rodape strong { font-size: 14px; }
+  .local__item { padding: 13px 14px; }
+  .local__acoes .btn { flex: 1 1 100%; }
 
   .categoria { grid-template-columns: 64px 1fr; }
   .categoria__arte { width: 64px; height: 56px; }
@@ -207,6 +209,10 @@
   .carrinho__rodape { padding: 16px 18px 20px; }
 
   .termos { font-size: 11.5px; }
+
+  .contato { flex-wrap: wrap; }
+  .contato__info { flex: 1 1 140px; }
+  .contato .btn { width: 100%; }
 }
 
 @media (max-width: 400px) {
@@ -215,5 +221,5 @@
   .produto__btn .texto { display: none; }
   .produto__btn { gap: 0; }
   .produto__btn .icone { width: 17px; height: 17px; }
-  .hero__flutuante--off { display: none; }
+  .local__mapa { min-height: 280px; }
 }
