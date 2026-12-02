@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silva&amp;Silva Colchões e Móveis — Seu descanso merece o melhor</title>
+  <meta name="description" content="Colchões, camas, sofás e móveis para sua casa. Monte seu carrinho e finalize direto pelo WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23cc3dff'/><text x='32' y='45' font-family='Arial' font-size='34' font-weight='bold' text-anchor='middle' fill='white'>S</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/componentes.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/catalogo.css">
+  <link rel="stylesheet" href="assets/css/produto.css">
+  <link rel="stylesheet" href="assets/css/responsivo.css">
+</head>
+<body>
+
+  <!-- ============================== TOPBAR ============================== -->
+  <div class="faixa-topo">
+    <div class="container faixa-topo__linha">
+      <span class="faixa-topo__item">
+        <svg class="icone"><use href="#i-local"/></svg> Entregamos em toda a região
+      </span>
+      <span class="faixa-topo__item">
+        <svg class="icone"><use href="#i-cartao"/></svg> Parcele em até <strong>10x sem juros</strong>
+      </span>
+      <span class="faixa-topo__item">
+        <svg class="icone"><use href="#i-telefone"/></svg> (11) 99999-9999
+      </span>
+    </div>
+  </div>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="cabecalho">
+    <div class="container cabecalho__linha">
+      <button class="icone-botao cabecalho__menu" data-menu aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <svg class="icone"><use href="#i-menu"/></svg>
+      </button>
+
+      <a class="logo" href="index.html" aria-label="Silva e Silva Colchões e Móveis">
+        <span class="logo__nome">Silva<em>&amp;</em>Silva</span>
+        <span class="logo__sub">Colchões &amp; Móveis</span>
+      </a>
+
+      <nav class="nav" id="menu-principal" data-nav aria-label="Menu principal">
+        <a class="nav__link is-ativo" href="index.html">Início</a>
+        <a class="nav__link" href="catalogo.html">Catálogo</a>
+        <a class="nav__link" href="catalogo.html?busca=colchao">Colchões</a>
+        <a class="nav__link" href="catalogo.html">Móveis</a>
+        <a class="nav__link" href="#sobre">A loja</a>
+      </nav>
+
+      <div class="cabecalho__acoes">
+        <form class="busca" role="search" data-form-busca>
+          <input type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
+          <button type="submit" aria-label="Buscar">
+            <svg class="icone icone--sm"><use href="#i-busca"/></svg>
+          </button>
+        </form>
+        <button class="icone-botao icone-botao--carrinho" data-abrir-carrinho aria-label="Abrir carrinho">
+          <svg class="icone"><use href="#i-carrinho"/></svg>
+          <span class="carrinho-contador" data-contador hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== HERO ============================== -->
+    <section class="hero">
+      <div class="container hero__grade">
+        <div>
+          <span class="hero__etiqueta"><span>Novo</span> Coleção 2026</span>
+          <h1 class="hero__titulo">Seu descanso<br>merece o <em>melhor</em>.</h1>
+          <p class="hero__texto">
+            Colchões, camas e móveis selecionados para transformar a sua casa.
+            Qualidade de loja de família, com o conforto que você merece.
+          </p>
+          <div class="hero__acoes">
+            <a class="btn btn--primario" href="catalogo.html">
+              Ver catálogo
+              <svg class="icone icone--sm"><use href="#i-seta"/></svg>
+            </a>
+            <a class="btn btn--contorno" href="https://wa.me/5511999999999" target="_blank" rel="noopener">
+              <svg class="icone icone--sm"><use href="#i-whats"/></svg>
+              Falar com a loja
+            </a>
+          </div>
+          <div class="hero__numeros">
+            <div class="hero__numero"><strong>+500</strong><span>clientes atendidos</span></div>
+            <div class="hero__numero"><strong>10<em>x</em></strong><span>sem juros no cartão</span></div>
+            <div class="hero__numero"><strong>15<em> anos</em></strong><span>de tradição na região</span></div>
+          </div>
+        </div>
+
+        <div class="hero__vitrine">
+          <div class="hero__brilho"></div>
+          <div class="hero__cartao">
+            <div class="hero__cartao-topo">
+              <span class="selo selo--novo">Mais vendido</span>
+              <span class="hero__avaliacao"><span class="estrelas">★★★★★</span> 4,9 · 128 avaliações</span>
+            </div>
+            <div class="hero__arte">
+              <svg class="arte"><use href="#art-colchao"/></svg>
+            </div>
+            <div class="hero__cartao-rodape">
+              <div>
+                <strong>Colchão Ortopédico Premium</strong>
+                <span>Queen · Bege</span>
+              </div>
+              <div class="hero__preco">
+                <small>a partir de</small>
+                <strong>R$ 1.899</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__flutuante hero__flutuante--frete">
+            <span class="bolinha"><svg class="icone"><use href="#i-caminhao"/></svg></span>
+            <div><strong>Frete grátis</strong><small>na sua região</small></div>
+          </div>
+          <div class="hero__flutuante hero__flutuante--off">
+            <strong>-30%</strong><small>em colchões</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CONFIANÇA =========================== -->
+    <div class="container confianca">
+      <div class="confianca__grade">
+        <div class="confianca__item">
+          <span class="confianca__icone"><svg class="icone"><use href="#i-caminhao"/></svg></span>
+          <div><strong>Frete grátis</strong><span>Acima de R$ 1.500 na região</span></div>
+        </div>
+        <div class="confianca__item">
+          <span class="confianca__icone"><svg class="icone"><use href="#i-cartao"/></svg></span>
+          <div><strong>10x sem juros</strong><span>No cartão de crédito</span></div>
+        </div>
+        <div class="confianca__item">
+          <span class="confianca__icone"><svg class="icone"><use href="#i-escudo"/></svg></span>
+          <div><strong>Garantia estendida</strong><span>Até 5 anos de garantia</span></div>
+        </div>
+        <div class="confianca__item">
+          <span class="confianca__icone"><svg class="icone"><use href="#i-atendimento"/></svg></span>
+          <div><strong>Atendimento humano</strong><span>Fale direto com a loja</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================ CATEGORIAS ========================== -->
+    <section class="secao" data-revelar>
+      <div class="container">
+        <div class="secao__topo">
+          <div>
+            <span class="etiqueta">Explore</span>
+            <h2 class="secao__titulo">Categorias para toda a casa</h2>
+          </div>
+          <a class="link-seta" href="catalogo.html">Ver tudo <svg class="icone"><use href="#i-seta"/></svg></a>
+        </div>
+
+        <div class="categorias">
+          <a class="categoria" href="catalogo.html?busca=colchao">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-colchao"/></svg></span>
+            <span class="categoria__texto"><strong>Colchões</strong><span>24 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+          <a class="categoria" href="catalogo.html?busca=cama">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-cama"/></svg></span>
+            <span class="categoria__texto"><strong>Camas e camas box</strong><span>12 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+          <a class="categoria" href="catalogo.html?busca=sofa">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-sofa"/></svg></span>
+            <span class="categoria__texto"><strong>Sofás</strong><span>18 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+          <a class="categoria" href="catalogo.html?busca=guarda-roupa">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-guarda-roupa"/></svg></span>
+            <span class="categoria__texto"><strong>Guarda-roupas</strong><span>9 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+          <a class="categoria" href="catalogo.html?busca=mesa">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-mesa"/></svg></span>
+            <span class="categoria__texto"><strong>Mesas e jantar</strong><span>7 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+          <a class="categoria" href="catalogo.html?busca=poltrona">
+            <span class="categoria__arte"><svg class="arte"><use href="#art-poltrona"/></svg></span>
+            <span class="categoria__texto"><strong>Poltronas</strong><span>11 produtos</span></span>
+            <span class="categoria__seta"><svg class="icone"><use href="#i-seta"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= DESTAQUES ========================== -->
+    <section class="secao secao--fundo" data-revelar>
+      <div class="container">
+        <div class="secao__topo">
+          <div>
+            <span class="etiqueta">Selecionados</span>
+            <h2 class="secao__titulo">Destaques da loja</h2>
+            <p class="secao__descricao">Os queridinhos dos nossos clientes, com preço justo e entrega rápida.</p>
+          </div>
+          <a class="link-seta" href="catalogo.html">Ver todos <svg class="icone"><use href="#i-seta"/></svg></a>
+        </div>
+
+        <div class="grade-produtos">
+          <!-- Produto 1 -->
+          <article class="produto">
+            <div class="produto__midia">
+              <span class="selo selo--off">-24%</span>
+              <button class="produto__favorito" data-favorito aria-label="Favoritar produto" aria-pressed="false">
+                <svg class="icone"><use href="#i-coracao"/></svg>
+              </button>
+              <a class="produto__arte" href="produto.html" aria-label="Ver Colchão Ortopédico Premium">
+                <svg class="arte"><use href="#art-colchao"/></svg>
+              </a>
+            </div>
+            <div class="produto__corpo">
+              <span class="produto__categoria">Colchões</span>
+              <h3 class="produto__nome"><a href="produto.html">Colchão Ortopédico Premium</a></h3>
+              <div class="produto__avaliacao"><span class="estrelas">★★★★★</span> 4,9 (128)</div>
+              <div class="produto__precos">
+                <span class="produto__de">R$ 2.499,00</span>
+                <strong class="produto__por">R$ 1.899,00</strong>
+                <span class="produto__parcelas">10x de <strong>R$ 189,90</strong> sem juros</span>
+              </div>
+              <button class="produto__btn" data-adicionar data-id="colchao-premium" data-nome="Colchão Ortopédico Premium" data-preco="1899" data-cor="Bege" data-tamanho="Queen" data-arte="art-colchao">
+                <svg class="icone"><use href="#i-carrinho"/></svg><span class="texto">Adicionar</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Produto 2 -->
+          <article class="produto">
+            <div class="produto__midia">
+              <button class="produto__favorito" data-favorito aria-label="Favoritar produto" aria-pressed="false">
+                <svg class="icone"><use href="#i-coracao"/></svg>
+              </button>
+              <a class="produto__arte" href="produto.html" aria-label="Ver Sofá Retrátil 3 Lugares">
+                <svg class="arte"><use href="#art-sofa"/></svg>
+              </a>
+            </div>
+            <div class="produto__corpo">
+              <span class="produto__categoria">Sofás</span>
+              <h3 class="produto__nome"><a href="produto.html">Sofá Retrátil 3 Lugares</a></h3>
+              <div class="produto__avaliacao"><span class="estrelas">★★★★★</span> 5,0 (64)</div>
+              <div class="produto__precos">
+                <strong class="produto__por">R$ 2.349,00</strong>
+                <span class="produto__parcelas">10x de <strong>R$ 234,90</strong> sem juros</span>
+              </div>
+              <button class="produto__btn" data-adicionar data-id="sofa-retratil" data-nome="Sofá Retrátil 3 Lugares" data-preco="2349" data-cor="Cinza" data-tamanho="3 lugares" data-arte="art-sofa">
+                <svg class="icone"><use href="#i-carrinho"/></svg><span class="texto">Adicionar</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Produto 3 -->
+          <article class="produto">
+            <div class="produto__midia">
+              <span class="selo selo--off">-20%</span>
+              <button class="produto__favorito" data-favorito aria-label="Favoritar produto" aria-pressed="false">
+                <svg class="icone"><use href="#i-coracao"/></svg>
+              </button>
+              <a class="produto__arte" href="produto.html" aria-label="Ver Cama Box Casal + Colchão">
+                <svg class="arte"><use href="#art-cama"/></svg>
+              </a>
+            </div>
+            <div class="produto__corpo">
+              <span class="produto__categoria">Camas</span>
+              <h3 class="produto__nome"><a href="produto.html">Cama Box Casal + Colchão</a></h3>
+              <div class="produto__avaliacao"><span class="estrelas">★★★★☆</span> 4,7 (39)</div>
+              <div class="produto__precos">
+                <span class="produto__de">R$ 1.999,00</span>
+                <strong class="produto__por">R$ 1.599,00</strong>
+                <span class="produto__parcelas">10x de <strong>R$ 159,90</strong> sem juros</span>
+              </div>
+              <button class="produto__btn" data-adicionar data-id="cama-box-casal" data-nome="Cama Box Casal + Colchão" data-preco="1599" data-cor="Bege" data-tamanho="Casal" data-arte="art-cama">
+                <svg class="icone"><use href="#i-carrinho"/></svg><span class="texto">Adicionar</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Produto 4 -->
+          <article class="produto">
+            <div class="produto__midia">
+              <span class="selo selo--novo">Novo</span>
+              <button class="produto__favorito" data-favorito aria-label="Favoritar produto" aria-pressed="false">
+                <svg class="icone"><use href="#i-coracao"/></svg>
+              </button>
+              <a class="produto__arte" href="produto.html" aria-label="Ver Guarda-Roupa 6 Portas">
+                <svg class="arte"><use href="#art-guarda-roupa"/></svg>
+              </a>
+            </div>
+            <div class="produto__corpo">
+              <span class="produto__categoria">Guarda-roupas</span>
+              <h3 class="produto__nome"><a href="produto.html">Guarda-Roupa 6 Portas</a></h3>
+              <div class="produto__avaliacao"><span class="estrelas">★★★★★</span> 4,8 (22)</div>
+              <div class="produto__precos">
+                <strong class="produto__por">R$ 1.299,00</strong>
+                <span class="produto__parcelas">10x de <strong>R$ 129,90</strong> sem juros</span>
+              </div>
+              <button class="produto__btn" data-adicionar data-id="guarda-roupa-6" data-nome="Guarda-Roupa 6 Portas" data-preco="1299" data-cor="Branco" data-tamanho="Padrão" data-arte="art-guarda-roupa">
+                <svg class="icone"><use href="#i-carrinho"/></svg><span class="texto">Adicionar</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROMO ============================= -->
+    <section class="secao" data-revelar>
+      <div class="container">
+        <div class="banner-promo">
+          <div class="banner-promo__texto">
+            <span class="banner-promo__selo">Oferta da semana</span>
+            <h2>Até 40% OFF em colchões selecionados</h2>
+            <p>Renove o seu descanso pagando menos. Oferta válida enquanto durarem os estoques.</p>
+            <a class="btn" href="catalogo.html">Aproveitar ofertas <svg class="icone icone--sm"><use href="#i-seta"/></svg></a>
+          </div>
+          <svg class="arte banner-promo__arte"><use href="#art-colchao"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== A LOJA =========================== -->
+    <section class="secao" id="sobre" data-revelar>
+      <div class="container sobre">
+        <div class="sobre__visual">
+          <svg class="arte"><use href="#art-cama"/></svg>
+          <div class="sobre__selo">
+            <strong>15 anos</strong>
+            <span>de história e confiança</span>
+          </div>
+        </div>
+        <div class="sobre__texto">
+          <span class="etiqueta">Nossa história</span>
+          <h2 class="secao__titulo">Uma loja de família,<br>para a sua família</h2>
+          <p>
+            A Silva&amp;Silva nasceu do sonho de oferecer móveis de qualidade com o atendimento
+            próximo de quem conhece cada cliente pelo nome. Aqui você não compra com um robô:
+            conversa com gente de verdade, tira dúvidas e recebe o produto no conforto da sua casa.
+          </p>
+          <ul class="sobre__lista">
+            <li>
+              <span class="sobre__check"><svg class="icone"><use href="#i-check"/></svg></span>
+              <div><strong>Atendimento personalizado</strong><span>Ajuda para escolher o tamanho e o modelo ideal.</span></div>
+            </li>
+            <li>
+              <span class="sobre__check"><svg class="icone"><use href="#i-check"/></svg></span>
+              <div><strong>Entrega e montagem</strong><span>Levamos até você e montamos os móveis.</span></div>
+            </li>
+            <li>
+              <span class="sobre__check"><svg class="icone"><use href="#i-check"/></svg></span>
+              <div><strong>Compra sem burocracia</strong><span>Monte o carrinho e finalize pelo WhatsApp.</span></div>
+            </li>
+          </ul>
+          <a class="btn btn--primario" href="https://wa.me/5511999999999" target="_blank" rel="noopener">
+            <svg class="icone icone--sm"><use href="#i-whats"/></svg> Conversar com a loja
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== RODAPÉ ============================== -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+        <div>
+          <a class="logo" href="index.html">
+            <span class="logo__nome">Silva<em>&amp;</em>Silva</span>
+            <span class="logo__sub">Colchões &amp; Móveis</span>
+          </a>
+          <p class="rodape__texto">
+            Colchões e móveis para deixar sua casa mais confortável, com o cuidado e a confiança
+            de uma loja de família.
+          </p>
+          <div class="rodape__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icone"><use href="#i-instagram"/></svg></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icone"><use href="#i-facebook"/></svg></a>
+            <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icone"><use href="#i-whats"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="rodape__titulo">Navegue</h3>
+          <ul class="rodape__lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="catalogo.html">Catálogo completo</a></li>
+            <li><a href="catalogo.html">Promoções</a></li>
+            <li><a href="#sobre">A loja</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="rodape__titulo">Categorias</h3>
+          <ul class="rodape__lista">
+            <li><a href="catalogo.html?busca=colchao">Colchões</a></li>
+            <li><a href="catalogo.html?busca=cama">Camas</a></li>
+            <li><a href="catalogo.html?busca=sofa">Sofás</a></li>
+            <li><a href="catalogo.html?busca=guarda-roupa">Guarda-roupas</a></li>
+            <li><a href="catalogo.html?busca=mesa">Mesas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="rodape__titulo">Fale com a gente</h3>
+          <ul class="rodape__contato">
+            <li><svg class="icone"><use href="#i-whats"/></svg><span>(11) 99999-9999<br><small>Seg. a sáb., 8h às 18h</small></span></li>
+            <li><svg class="icone"><use href="#i-email"/></svg><span>contato@silvaesilva.com.br</span></li>
+            <li><svg class="icone"><use href="#i-local"/></svg><span>Rua das Flores, 123 — Centro</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rodape__base">
+        <span>© <span data-ano>2026</span> Silva&amp;Silva Colchões e Móveis. Todos os direitos reservados.</span>
+        <span>Protótipo visual — imagens ilustrativas.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="btn-flutuante" href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg class="icone"><use href="#i-whats"/></svg>
+  </a>
+
+  <script src="assets/js/arte.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
